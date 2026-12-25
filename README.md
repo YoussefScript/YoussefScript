@@ -9,8 +9,7 @@
 
 ## 👨‍💻 About Me
 
-I am Youssef Beshay, a 17-year-old full stack developer in my second year of high school. I build modern web applications with Next.js, bringing together responsive interfaces and the functionality behind them. I am also working to deepen my backend skills with Node.js, NestJS, and other server-side technologies, so I can build more complete applications and grow into a stronger full stack developer.
-
+I am Youssef Beshay, a 17-year-old full stack developer in my second year of high school with over two years of experience in building modern web applications with Next.js, bringing together responsive interfaces and the functionality behind them. I am also working to deepen my backend skills with Node.js, NestJS, and other server-side technologies, so I can build more complete applications and grow into a stronger full stack developer.
 ---
 
 # 💻 Tech Stack
