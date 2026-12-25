@@ -1,7 +1,7 @@
 <div align="center">
 
 # 👋 Hi, I'm **Youssef Beshay**
-### **Full-Stack Developer**
+### **Front-End Developer**
 
 </div>
 
@@ -9,8 +9,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a passionate **Full-Stack Developer** with a love for creating beautiful, responsive, and user-friendly web applications.  
-My journey in web development started with curiosity and has grown into a dedication to building modern digital experiences. I enjoy learning new technologies, contributing to open-source projects, and turning ideas into clean, high-quality interfaces.  
+I’m Youssef Beshay, a 17-year-old frontend developer currently in my second year of secondary school. Over the past two years, I’ve built responsive websites and modern interfaces with React and Next.js. I enjoy taking an idea from an early concept to a clear, useful experience, paying attention to interaction details, accessibility, and code that is easy to maintain. I’m also gaining hands-on experience with full stack tools including Node.js, PostgreSQL, and MongoDB.
 
 ---
 
